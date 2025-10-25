@@ -1,0 +1,19 @@
+{
+  "name": "margways-india",
+  "version": "1.0.0",
+  "description": "Road contractor tracking application with map view and user interactions",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "client": "cd client && npm run dev",
+    "server": "cd server && npm run dev",
+    "build": "cd client && npm run build",
+    "install-all": "npm install && cd client && npm install && cd ../server && npm install"
+  },
+  "keywords": ["road", "contractor", "tracking", "map", "india"],
+  "author": "Darsh Jain",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
